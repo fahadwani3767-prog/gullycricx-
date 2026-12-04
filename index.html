@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<title>GullycricX | Cricket Universe</title>
+<style>
+:root{--bg:#080b12;--panel:#111827;--panel2:#172033;--text:#f4f7ff;--muted:#9aa8bd;--lime:#b8ff5c;--cyan:#52e5ff;--line:#273449}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#152b3c 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent)}
+.wrap{width:min(1120px,92%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:2}.brand{font-weight:950;letter-spacing:-1px;font-size:24px}.brand span{color:var(--lime)}.links{display:flex;gap:25px}.links a{color:var(--muted);text-decoration:none;font-size:14px}.links a:hover{color:var(--lime)}.live{border:1px solid #39542a;color:var(--lime);border-radius:30px;padding:8px 12px;font-size:11px;letter-spacing:1px}
+.hero{min-height:520px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;padding:70px 0}.eyebrow{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.95;letter-spacing:-5px;margin:18px 0}.hero h1 span{color:var(--lime);text-shadow:0 0 35px #b8ff5c55}.hero p{color:var(--muted);max-width:520px;line-height:1.8}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 19px;border-radius:10px;background:var(--lime);color:#10170b;text-decoration:none;font-weight:900;font-size:13px}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}.orb-wrap{height:340px;display:grid;place-items:center;position:relative}.orb{width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff6b8,#ff9d35 18%,#bd3b19 55%,#451322 75%);box-shadow:0 0 55px #ff813b55,inset -20px -25px 40px #210b20;animation:float 4s ease-in-out infinite;position:relative}.orb:before,.orb:after{content:"";position:absolute;border:2px solid #fff8;border-radius:50%;inset:25px 65px;transform:rotate(35deg)}.orb:after{transform:rotate(-35deg)}.ring{position:absolute;width:320px;height:100px;border:1px solid #b8ff5c88;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 20px #b8ff5c22}.tag{position:absolute;bottom:20px;right:0;background:#111c2c;border:1px solid var(--line);padding:13px 16px;border-radius:12px;color:var(--cyan);font-size:12px}
+@keyframes float{50%{transform:translateY(-15px) rotate(7deg)}}.section{padding:42px 0 65px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px}.section h2{font-size:27px;margin:8px 0}.sub{color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(145deg,#172235,#0e1522);border:1px solid var(--line);border-radius:17px;padding:20px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#b8ff5c88;box-shadow:0 15px 40px #0005}.pill{font-size:10px;color:var(--lime);letter-spacing:1px;font-weight:900}.teams{display:flex;justify-content:space-between;align-items:center;margin:18px 0;font-size:19px;font-weight:900}.vs{font-size:11px;color:var(--muted)}.score{color:var(--muted);font-size:12px}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px}.feature b{display:block;margin:10px 0 5px}.feature span{font-size:12px;color:var(--muted)}.emoji{font-size:25px}.table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden}.table th,.table td{text-align:left;padding:15px;border-bottom:1px solid var(--line);font-size:13px}.table th{color:var(--lime);font-size:11px;letter-spacing:1px}.table td:last-child{color:var(--cyan)}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:55px 0 30px}.orb-wrap{height:270px}.orb{width:190px;height:190px}.ring{width:250px}.cards{grid-template-columns:1fr}.feature-grid{grid-template-columns:repeat(2,1fr)}.hero h1{letter-spacing:-3px}.section-head{align-items:start;flex-direction:column;gap:6px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">GULLY<span>CRICX</span></div>
+  <nav class="links"><a href="#players">Players</a><a href="#records">Records</a><a href="#hub">Cricket Hub</a></nav>
+  <div class="live">● THE CRICKET ZONE</div>
+</header>
+<main class="wrap">
+<section class="hero">
+ <div>
+  <div class="eyebrow">YOUR GULLY. YOUR CRICKET.</div>
+  <h1>CRICKET.<br><span>UNFILTERED.</span></h1>
+  <p>Welcome to GullycricX — your gully cricket home for player stats, records, match days and the spirit of the game.</p>
+  <div class="actions"><a class="btn" href="#players">MEET THE SQUAD ↗</a><a class="btn alt" href="#records">VIEW RECORDS</a></div>
+ </div>
+ <div class="orb-wrap"><div class="ring"></div><div class="orb"></div><div class="tag">⚡ BUILT FOR CRICKET FANS</div></div>
+</section>
+
+<section class="section reveal" id="players">
+ <div class="section-head"><div><div class="eyebrow">GULLYCRICX • SQUAD</div><h2>Meet the players</h2></div><div class="sub">Career stats supplied by you</div></div>
+ <div class="cards">
+  <article class="card"><div class="pill">PLAYER 01 • BATSMAN</div><h3 style="font-size:23px;margin:12px 0 4px">Humzah</h3><div class="score">Right-handed batsman</div><div class="teams"><span>3,878</span><span class="vs">RUNS</span></div><div class="score">7 centuries • 26 half-centuries • 3 double-centuries</div><div class="score" style="margin-top:9px">69 wickets • Economy: 6.99</div></article>
+  <article class="card"><div class="pill">PLAYER 02 • BOWLER</div><h3 style="font-size:23px;margin:12px 0 4px">Zuhaib</h3><div class="score">Right-arm fast</div><div class="teams"><span>2,568</span><span class="vs">RUNS</span></div><div class="score">1 century • 17 half-centuries • 0 double-centuries</div><div class="score" style="margin-top:9px">127 wickets • Economy: 7.87</div></article>
+  <article class="card"><div class="pill">PLAYER 03 • BOWLER</div><h3 style="font-size:23px;margin:12px 0 4px">Salik</h3><div class="score">Right-arm fast</div><div class="teams"><span>2,568</span><span class="vs">RUNS</span></div><div class="score">1 century • 15 half-centuries • 0 double-centuries</div><div class="score" style="margin-top:9px">212 wickets • Economy: 8.63</div></article>
+  <article class="card"><div class="pill">PLAYER 04 • BOWLER</div><h3 style="font-size:23px;margin:12px 0 4px">Fahad</h3><div class="score">Right-arm fast</div><div class="teams"><span>3,468</span><span class="vs">RUNS</span></div><div class="score">4 centuries • 23 half-centuries • 1 double-century</div><div class="score" style="margin-top:9px">203 wickets • Economy: 6.75</div></article>
+ </div>
+</section>
+<section class="section reveal" id="records">
+ <div class="eyebrow">THE RECORD BOOK</div><h2>Gully cricket records</h2>
+ <div class="feature-grid">
+  <div class="feature"><div class="emoji">🏏</div><b>Highest individual score</b><span>Humzah • 404 runs</span></div>
+  <div class="feature"><div class="emoji">🎯</div><b>Most wickets in a day</b><span>Fahad • 17 wickets</span></div>
+  <div class="feature"><div class="emoji">⚡</div><b>Fastest ball</b><span>Salik • 126.8 km/h</span></div>
+  <div class="feature"><div class="emoji">🌀</div><b>Best spinner</b><span>Zuhaib</span></div>
+ </div>
+</section>
+<section class="section reveal" id="hub">
+ <div class="eyebrow">THE GULLYCRICX EXPERIENCE</div><h2>Everything cricket, in one place.</h2>
+ <div class="feature-grid">
+  <div class="feature"><div class="emoji">🏏</div><b>Match Zone</b><span>Follow featured fixtures and match-day action.</span></div>
+  <div class="feature"><div class="emoji">📊</div><b>Stats Arena</b><span>Explore player and team performance.</span></div>
+  <div class="feature"><div class="emoji">🔥</div><b>Fan Corner</b><span>Celebrate rivalries and unforgettable moments.</span></div>
+  <div class="feature"><div class="emoji">🏆</div><b>Legends Wall</b><span>Shout out to the stars of the game.</span></div>
+ </div>
+</section>
+</main>
+<footer class="wrap"><span>© 2026 GullycricX • Your gully cricket stats & records</span><span>Cricket lives here. ⚡</span></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
